@@ -1,0 +1,13 @@
+<idea-plugin>
+  <id>com.bacon.defectlens</id>
+  <name>Defect Lens</name>
+  <version>0.2.7</version>
+  <vendor email="engineering@example.com">Bacon</vendor>
+  <description><![CDATA[ArkTS defect localization and patch suggestions for DevEco Studio.]]></description>
+  <idea-version since-build="243.24978" until-build="243.*" />
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <!-- Hosts the bundled React frontend in DevEco Studio's JCEF Tool Window. -->
+    <toolWindow id="Defect Lens" anchor="right" icon="AllIcons.Toolwindows.ToolWindowMessages" factoryClass="com.bacon.defectlens.DefectLensToolWindowFactory" />
+  </extensions>
+</idea-plugin>

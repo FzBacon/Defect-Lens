@@ -1,0 +1,14 @@
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2.8
+tree-sitter>=0.26
+openai>=1.0
+requests>=2.31
+pyarrow>=14.0
+pillow>=10.0
+tiktoken>=0.5
+networkx>=3.0
+pyvis>=0.3
+matplotlib>=3.7
+tqdm>=4.65
+transformers>=4.40

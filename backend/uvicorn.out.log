@@ -1,0 +1,2 @@
+INFO:     127.0.0.1:51733 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51747 - "POST /api/analyze HTTP/1.1" 200 OK
